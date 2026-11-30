@@ -1,0 +1,4 @@
+interface:
+  display_name: "Лабораторные в Logisim-evolution"
+  short_description: "Сборка и проверка цифровых схем по заданию и варианту"
+  default_prompt: "Используй $logisim-lab, чтобы собрать схему по моему заданию и проверить её в Logisim-evolution."
